@@ -42,7 +42,7 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 |---|---|
 | Total | 13 |
 | Day | 0 |
-| Week | 3 |
+| Week | 0 |
 | Month | 13 (partial) |
 | Year | 13 (partial) |
 
@@ -51,11 +51,11 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Repository | `N6REJ/Bears-Hot-Swap` |
 | CurseForge mod id | `1823207` |
 | Update mode | daily |
-| Period | week `2026-W48`, month `Nov 2026`, year `2026` |
+| Period | week `2026-W49`, month `Nov 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 8 |
+| Snapshots | 9 |
 | Partial | month, year |
-| Generated at | `2026-11-29T12:49:48.002Z` |
+| Generated at | `2026-11-30T14:44:53.713Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears-Hot-Swap/main/stats/downloads.json)
 
