@@ -6,7 +6,6 @@
 [![GitHub release](https://img.shields.io/github/release/N6REJ/Bears-Hot-Swap.svg)](https://GitHub.com/N6REJ/Bears-Hot-Swap/releases/)
 
 ![Supports](https://img.shields.io/badge/Supports-Forever-0B68D7)
-![Ready for](https://img.shields.io/badge/Ready_for-Forever-darkgreen)
 [![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1823207-purple)](https://www.curseforge.com/wow/addons/bears-hot-swap)
 
 Automatically swaps a saved equipment set when you shift in or out of a tracked form or aura (e.g. Bear Form). Built for **WoW:Forever** (interface 16001).
