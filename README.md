@@ -1,6 +1,13 @@
 # Bears Hot Swap
 
-[![WoW Version](https://img.shields.io/badge/WoW-Forever-darkgreen)](https://worldofwarcraft.blizzard.com/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![GitHub](https://img.shields.io/badge/GitHub-Source-blue?logo=github)](https://github.com/N6REJ/Bears-Hot-Swap)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Size](https://img.shields.io/github/repo-size/N6REJ/Bears-Hot-Swap)
+[![Build Curse Release](https://github.com/N6REJ/Bears-Hot-Swap/actions/workflows/release.yml/badge.svg)](https://github.com/N6REJ/Bears-Hot-Swap/actions/workflows/release.yml)
+[![GitHub release](https://img.shields.io/github/release/N6REJ/Bears-Hot-Swap.svg)](https://GitHub.com/N6REJ/Bears-Hot-Swap/releases/)
+
+![Supports](https://img.shields.io/badge/Supports-Forever-0B68D7)
+![1.60.1](https://img.shields.io/badge/Ready_for-1.60.1-darkgreen)
+[![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1823207-purple)](https://www.curseforge.com/wow/addons/bears-hot-swap)
 
 Automatically swaps a saved equipment set when you shift in or out of a tracked form or aura (e.g. Bear Form). Built for **WoW:Forever** (interface 16001).
 
