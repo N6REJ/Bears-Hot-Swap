@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2026.12.30
 - Made `/bhs debug` and the minimap button's right-click open the Debug tab (previously a no-op).
 - Corrected README feature/usage docs to match the actual UI.
 - Fixed combat handling: gear swaps are now queued while in combat and reliably applied after combat ends (including when combat state is detected via `UnitAffectingCombat`).
