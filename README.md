@@ -41,3 +41,9 @@ Built for **WoW:Forever** only (`## Interface: 16001`).
 
 ## License
 MIT License — see `LICENSE`.
+
+## Support
+
+If you enjoy this addon, you can support development with a donation:
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue?logo=paypal)](https://www.paypal.me/BearLeeAble)
