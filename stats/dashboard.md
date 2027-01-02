@@ -40,11 +40,11 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 
 | Metric | Value |
 |---|---|
-| Total | 38 |
-| Day | 0 |
-| Week | 8 |
-| Month | 0 |
-| Year | 0 |
+| Total | 39 |
+| Day | 1 |
+| Week | 9 |
+| Month | 1 |
+| Year | 1 |
 
 | Field | Value |
 |---|---|
@@ -53,9 +53,9 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Update mode | daily |
 | Period | week `2027-W53`, month `Jan 2027`, year `2027` |
 | Window | 365 days |
-| Snapshots | 40 |
+| Snapshots | 41 |
 | Partial | none |
-| Generated at | `2027-01-01T12:00:12.006Z` |
+| Generated at | `2027-01-02T10:59:23.604Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears-Hot-Swap/main/stats/downloads.json)
 
